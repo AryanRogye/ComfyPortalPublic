@@ -3,6 +3,15 @@
     <channel>
         <title>ComfyPortal</title>
         <item>
+            <title>1.11</title>
+            <pubDate>Tue, 24 Nov 2026 22:00:37 -0600</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/AryanRogye/ComfyPortalPublic/releases/download/1.11/ComfyPortal-Installer.dmg" length="95950447" type="application/octet-stream" sparkle:edSignature="F2nPZWmU/3y7bQbK3Dn2yDtOjqkcd/6F7JlfVF2kG7LK2r8rirSdHoBhVu23Kp9BgiB6nuwqtZ34qFzRIWDkCw=="/>
+        </item>
+        <item>
             <title>1.10</title>
             <pubDate>Sat, 14 Nov 2026 18:18:51 -0600</pubDate>
             <sparkle:version>10</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/AryanRogye/ComfyPortalPublic/releases/download/1.9/ComfyPortal-Installer.dmg" length="94643724" type="application/octet-stream" sparkle:edSignature="jK0UCpMTm9a9xuH7+TDIoVFRmhRkqwnHK2+BgQhUdF8ZvDqs7t2FBAiJsmYaXjh1NWbG5PT2rpdEBQsKyHYhDQ=="/>
-        </item>
-        <item>
-            <title>1.8</title>
-            <pubDate>Thu, 12 Nov 2026 12:12:51 -0600</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/AryanRogye/ComfyPortalPublic/releases/download/1.8/ComfyPortal-Installer.dmg" length="90262211" type="application/octet-stream" sparkle:edSignature="48s0AyssbIEhR4135pGflsy30UR6A+dMurbvz7vp0oZxibwlejBnsxwlQLrn3+CQxPvawCZSvPpfxgmBLsfpDQ=="/>
         </item>
         <item>
             <title>1.4</title>
