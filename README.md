@@ -48,6 +48,7 @@ The modified WebKit source is available at [ComfyWebKit](https://github.com/Arya
 
 ## Related Projects
 
+- [ComfyPortal](https://github.com/AryanRogye/ComfyPortal) — The browser's source code.
 - [ComfyWebKit](https://github.com/AryanRogye/ComfyWebKit) — Modified WebKit engine.
 - [ComfyMarkdownStore](https://github.com/AryanRogye/ComfyMarkdownStore) — Markdown storage and UI components.
 - [LocalShortcuts](https://github.com/AryanRogye/LocalShortcuts) — Native keyboard shortcut management.
@@ -58,7 +59,7 @@ The modified WebKit source is available at [ComfyWebKit](https://github.com/Arya
 
 ## Project Status
 
-ComfyPortal is actively developed and maintained as an independent project. Its modified WebKit source is publicly available.
+ComfyPortal is actively developed and maintained as an independent project. Its source code is available at [ComfyPortal](https://github.com/AryanRogye/ComfyPortal), and its modified WebKit source at [ComfyWebKit](https://github.com/AryanRogye/ComfyWebKit).
 
 Bug reports, feature requests, and feedback are welcome.
 
