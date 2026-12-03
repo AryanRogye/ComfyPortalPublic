@@ -27,7 +27,8 @@ ComfyPortal is available directly for macOS.
 - Native macOS interface with customizable appearance
 - Split tabs, pinned tabs, and visual tab switching
 - Tab hibernation and automatic tab expiration
-- Built-in content blocking, and support for the uBlock Origin Lite Safari extension
+- Safari Web Extensions support, so extensions like uBlock Origin Lite and Bitwarden run right in the browser
+- Built-in content blocking
 - Private browsing and Keychain-backed password management
 - Integrated Markdown notes editor
 - Built-in MCP server for browser automation
@@ -57,7 +58,7 @@ The modified WebKit source is available at [ComfyWebKit](https://github.com/Arya
 
 ## Project Status
 
-ComfyPortal is actively developed and maintained as an independent project. The browser's application source is currently private, while its modified WebKit source is publicly available.
+ComfyPortal is actively developed and maintained as an independent project. Its modified WebKit source is publicly available.
 
 Bug reports, feature requests, and feedback are welcome.
 
