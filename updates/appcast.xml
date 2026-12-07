@@ -3,6 +3,15 @@
     <channel>
         <title>ComfyPortal</title>
         <item>
+            <title>1.16</title>
+            <pubDate>Mon, 07 Dec 2026 17:18:50 -0600</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/AryanRogye/ComfyPortalPublic/releases/download/1.16/ComfyPortal-Installer.dmg" length="89691743" type="application/octet-stream" sparkle:edSignature="Udy3CSM3mD/cTNh5RB/p7861XacWGWg+mWE85Om8dF2+rDM3mxnqdN9Dcn9AgStjP63osIHaQEzsjbTYFEBWDA=="/>
+        </item>
+        <item>
             <title>1.15</title>
             <pubDate>Fri, 04 Dec 2026 17:54:09 -0600</pubDate>
             <sparkle:version>15</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/AryanRogye/ComfyPortalPublic/releases/download/1.14/ComfyPortal-Installer.dmg" length="89432108" type="application/octet-stream" sparkle:edSignature="nqRVY3NRN/Qi+7i44mtx2Spe+VQ3XM2Ri0wpH/pkfJS1so1bp63UcWIMsuZKaKDPV27K+Zr0Uvn+KWm+vfCjCQ=="/>
-        </item>
-        <item>
-            <title>1.13</title>
-            <pubDate>Sun, 29 Nov 2026 16:49:13 -0600</pubDate>
-            <sparkle:version>13</sparkle:version>
-            <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/AryanRogye/ComfyPortalPublic/releases/download/1.13/ComfyPortal-Installer.dmg" length="89064496" type="application/octet-stream" sparkle:edSignature="OfJtEI4ztQ4zAq1sWYHSEoeJhuel7umNPX/Cbcak/XgMZay+bAFowmFQerU05iq7H4muEtOMSbQhwHp1WKm9Bw=="/>
         </item>
         <item>
             <title>1.4</title>
