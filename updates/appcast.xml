@@ -3,6 +3,15 @@
     <channel>
         <title>ComfyPortal</title>
         <item>
+            <title>1.18</title>
+            <pubDate>Tue, 15 Dec 2026 15:35:51 -0600</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.4</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/AryanRogye/ComfyPortalPublic/releases/download/1.18/ComfyPortal-Installer.dmg" length="90375105" type="application/octet-stream" sparkle:edSignature="zFiZlkTD97VkKh4ZOvKNrb4pacNxZrrTle9LSJWetL6e6Mk8TlkhFgpzarAyK9DCxY3hdyPP+ak+OkmVQjixBg=="/>
+        </item>
+        <item>
             <title>1.16</title>
             <pubDate>Mon, 07 Dec 2026 17:18:50 -0600</pubDate>
             <sparkle:version>16</sparkle:version>
